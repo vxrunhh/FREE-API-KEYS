@@ -1,32 +1,72 @@
-# YAPORA Free API Hub
+<div align="center">
 
-> A curated directory of public APIs, free-tier services, documentation and integration ideas for Android, web and other applications.
+# ⚡ YAPORA FREE API HUB
 
-**YAPORA Developer Resources** · API Directory · Free-tier Discovery · Android & Web
+**Discover. Integrate. Build Something Great.**
 
-## Important
+A practical directory of public APIs, free-tier services and developer resources for Android, web and modern applications.
 
-**Free API does not mean unlimited or unrestricted.** Providers can change quotas, model access, eligibility, pricing and terms. Confirm current limits and commercial-use permissions on the official provider page before shipping. Availability may vary by country and account.
+[![API Directory](https://img.shields.io/badge/API%20Directory-12%20Categories-7C3AED?style=for-the-badge)](#-explore-the-api-hub)
+[![Developer Resource](https://img.shields.io/badge/Developer-Resource-0EA5E9?style=for-the-badge)](#-quick-start)
+[![YAPORA](https://img.shields.io/badge/Powered%20by-YAPORA-FF6A00?style=for-the-badge)](#-about-yapora)
 
-## Contents
+**12 categories · 80+ API options · Official documentation links**
 
-- [AI & machine learning](#ai)
-- [News & information](#news)
-- [Weather & environment](#weather)
-- [Images, video & media](#media)
-- [Movies & entertainment](#entertainment)
-- [Gaming & esports](#gaming)
-- [Maps & location](#maps)
-- [Finance & business](#finance)
-- [Education & language](#education)
-- [Developer & technology](#developer)
-- [Food & lifestyle](#food)
-- [Social & communication](#social)
-- [YAPORA integration plan](#yapora)
-- [Security checklist](#security)
-- [Contribute](#contribute)
+</div>
 
-## 1. AI & machine learning
+---
+
+## ✨ What you will find
+
+| Explore | Build with it |
+|:--|:--|
+| 🤖 AI, chat and language models | AI assistants, summaries and smart search |
+| 📰 News, weather and knowledge | Personalised feeds and useful daily information |
+| 🎬 Media, movies and gaming | Discovery, entertainment and game experiences |
+| 🗺️ Maps and finance | Location tools, currency and market information |
+| 💬 Social and developer tools | Community features, integrations and utilities |
+
+## 🧭 Explore the API hub
+
+> **Tip:** Open a category below, compare providers, then use the official **Get key / Register** and **Documentation** links. Some APIs work without a key; others require an account or approval.
+
+| Category | Includes |
+|:--|:--|
+| [AI & Machine Learning](#ai) | API providers, access notes and official links |
+| [News & Information](#news) | API providers, access notes and official links |
+| [Weather & Environment](#weather) | API providers, access notes and official links |
+| [Images, Video & Media](#media) | API providers, access notes and official links |
+| [Movies, TV & Entertainment](#entertainment) | API providers, access notes and official links |
+| [Gaming & Esports](#gaming) | API providers, access notes and official links |
+| [Maps, Location & Navigation](#maps) | API providers, access notes and official links |
+| [Finance, Currency & Business](#finance) | API providers, access notes and official links |
+| [Education, Books & Language](#education) | API providers, access notes and official links |
+| [Developer & Technology](#developer) | API providers, access notes and official links |
+| [Food, Nutrition & Lifestyle](#food) | API providers, access notes and official links |
+| [Social & Communication](#social) | API providers, access notes and official links |
+| [YAPORA integration roadmap](#-yapora-integration-roadmap) | Suggested feature priorities and architecture |
+| [Security checklist](#-security-first) | Protect keys, users and your app |
+| [Contribute](#-contribute) | Add APIs or update information |
+
+---
+
+## ⚡ Quick start
+
+1. **Choose a category** that matches the feature you want to build.
+2. **Open the provider website** and check whether the API is available for your account and region.
+3. **Read the official documentation** for authentication, endpoints, quotas and attribution.
+4. **Create credentials** only when required.
+5. **Test with small requests** and implement caching, error handling and rate limits.
+
+<div align="center">
+
+**Important:** A free tier is not necessarily unlimited, permanent or approved for commercial use.
+
+</div>
+
+<a id="ai"></a>
+<details>
+<summary><strong>AI & Machine Learning</strong> — open API list</summary>
 
 ### Google Gemini API
 Chat, text generation, reasoning and multimodal model capabilities.
@@ -93,7 +133,11 @@ Hosted inference for supported open models.
 
 YAPORA ideas: multilingual chatbot, writing assistant, summarisation and question answering. Check each model's rate limits, data retention policy and model licence.
 
-## 2. News & information
+</details>
+
+<a id="news"></a>
+<details>
+<summary><strong>News & Information</strong> — open API list</summary>
 
 | API | What it provides | Access & docs | Free access notes |
 | --- | --- | --- | --- |
@@ -107,7 +151,11 @@ YAPORA ideas: multilingual chatbot, writing assistant, summarisation and questio
 
 YAPORA ideas: regional and national news feeds, topic filters, technology updates and article summaries. Do not republish full copyrighted articles without permission; show permitted excerpts and link to the publisher.
 
-## 3. Weather & environment
+</details>
+
+<a id="weather"></a>
+<details>
+<summary><strong>Weather & Environment</strong> — open API list</summary>
 
 | API | Purpose | Access & docs | Free access notes |
 | --- | --- | --- | --- |
@@ -118,7 +166,11 @@ YAPORA ideas: regional and national news feeds, topic filters, technology update
 | IQAir | Air quality data | API access | Access and quotas depend on current plan. |
 | Open-Meteo | Weather forecast and historical data | Website · Docs | No key for eligible use; free service has usage and non-commercial conditions. |
 
-## 4. Images, video & media
+</details>
+
+<a id="media"></a>
+<details>
+<summary><strong>Images, Video & Media</strong> — open API list</summary>
 
 | API | Purpose | Access & docs | Free access notes |
 | --- | --- | --- | --- |
@@ -130,7 +182,11 @@ YAPORA ideas: regional and national news feeds, topic filters, technology update
 | Cloudinary | Image and video storage/transformation | Register · Docs | Free plan with monthly usage allowances. |
 | ImgBB | Image hosting | Get key & docs | Free hosting/API subject to terms and retention policy. |
 
-## 5. Movies, TV & entertainment
+</details>
+
+<a id="entertainment"></a>
+<details>
+<summary><strong>Movies, TV & Entertainment</strong> — open API list</summary>
 
 | API | Purpose | Access & docs | Free access notes |
 | --- | --- | --- | --- |
@@ -142,7 +198,11 @@ YAPORA ideas: regional and national news feeds, topic filters, technology update
 | TheTVDB | TV and series metadata | API information | Check current account and plan requirements. |
 | RAWG | Video game database | Register & docs | Free developer access subject to attribution and usage terms. |
 
-## 6. Gaming & esports
+</details>
+
+<a id="gaming"></a>
+<details>
+<summary><strong>Gaming & Esports</strong> — open API list</summary>
 
 | API | Purpose | Access & docs | Free access notes |
 | --- | --- | --- | --- |
@@ -153,7 +213,11 @@ YAPORA ideas: regional and national news feeds, topic filters, technology update
 | PandaScore | Esports fixtures and results | Register · Docs | Limited plan; check current free availability. |
 | PokéAPI | Pokémon game data | Docs | Public API; no key; fair-use limits apply. |
 
-## 7. Maps, location & navigation
+</details>
+
+<a id="maps"></a>
+<details>
+<summary><strong>Maps, Location & Navigation</strong> — open API list</summary>
 
 | API | Purpose | Access & docs | Free access notes |
 | --- | --- | --- | --- |
@@ -166,7 +230,11 @@ YAPORA ideas: regional and national news feeds, topic filters, technology update
 | LocationIQ | Geocoding and maps services | Register · Docs | Free daily request limits; verify plan terms. |
 | Nominatim / OpenStreetMap | Geocoding | Project · Usage policy | Public server has strict usage policy; not a bulk or high-volume production backend. |
 
-## 8. Finance, currency & business
+</details>
+
+<a id="finance"></a>
+<details>
+<summary><strong>Finance, Currency & Business</strong> — open API list</summary>
 
 | API | Purpose | Access & docs | Free access notes |
 | --- | --- | --- | --- |
@@ -178,7 +246,11 @@ YAPORA ideas: regional and national news feeds, topic filters, technology update
 | CoinGecko | Cryptocurrency prices and metadata | Get key · Docs | Free demo plan with request limits. |
 | Frankfurter | Reference exchange rates | API & docs | Public API; no key; not a live trading feed. |
 
-## 9. Education, books & language
+</details>
+
+<a id="education"></a>
+<details>
+<summary><strong>Education, Books & Language</strong> — open API list</summary>
 
 | API | Purpose | Access & docs | Free access notes |
 | --- | --- | --- | --- |
@@ -191,7 +263,11 @@ YAPORA ideas: regional and national news feeds, topic filters, technology update
 | Free Dictionary API | Definitions and phonetics | Docs | Public API; no key. |
 | NASA APIs | Space and science data | Get key · Docs | DEMO_KEY has low shared limits; personal key has higher published limits subject to change. |
 
-## 10. Developer & technology
+</details>
+
+<a id="developer"></a>
+<details>
+<summary><strong>Developer & Technology</strong> — open API list</summary>
 
 | API | Purpose | Access & docs | Free access notes |
 | --- | --- | --- | --- |
@@ -203,7 +279,11 @@ YAPORA ideas: regional and national news feeds, topic filters, technology update
 | npm Registry | Package metadata and versions | Docs | Public registry endpoints; fair-use and rate limits apply. |
 | Docker Hub | Container image and repository data | Account · Docs | Authentication and rate limits depend on endpoint and account. |
 
-## 11. Food, nutrition & lifestyle
+</details>
+
+<a id="food"></a>
+<details>
+<summary><strong>Food, Nutrition & Lifestyle</strong> — open API list</summary>
 
 | API | Purpose | Access & docs | Free access notes |
 | --- | --- | --- | --- |
@@ -213,7 +293,11 @@ YAPORA ideas: regional and national news feeds, topic filters, technology update
 | Open Food Facts | Food products, ingredients and nutrition labels | Docs | Open database/API; follow rate limits and ODbL attribution/share-alike obligations. |
 | USDA FoodData Central | Food and nutrient records | Get key · Docs | Free API key with published rate limits. |
 
-## 12. Social, communication & community
+</details>
+
+<a id="social"></a>
+<details>
+<summary><strong>Social & Communication</strong> — open API list</summary>
 
 | API | Purpose | Access & docs | Free access notes |
 | --- | --- | --- | --- |
@@ -225,7 +309,10 @@ YAPORA ideas: regional and national news feeds, topic filters, technology update
 | Mastodon API | Federated social posts and profiles | Docs | Public instance API; instance-specific limits and OAuth rules. |
 | Matrix | Decentralised chat and rooms | Project · Client-server API | Open protocol; homeserver hosting and usage may incur costs. |
 
-## 13. Suggested YAPORA integration roadmap
+</details>
+
+<a id="yapora-integration-roadmap"></a>
+## 🚀 YAPORA integration roadmap
 
 | Priority | Integration | Potential feature | Implementation note |
 | --- | --- | --- | --- |
@@ -273,7 +360,8 @@ YAPORA Android App (Kotlin + Jetpack Compose)
 - Do not make external API calls directly from the UI composable.
 - Check whether the provider permits commercial use before using it in a public app.
 
-## 14. API security checklist
+<a id="security-first"></a>
+## 🔐 Security-first
 
 - Never commit API keys, tokens, passwords or service-account files to GitHub.
 - Never embed secret keys in an Android APK; APK strings can be extracted.
@@ -286,7 +374,8 @@ YAPORA Android App (Kotlin + Jetpack Compose)
 - Review provider privacy policies, retention terms, attribution and licences.
 - Rotate exposed credentials immediately and remove them from repository history.
 
-## 15. Contribute to this directory
+<a id="contribute"></a>
+## 🤝 Contribute
 
 Found a legitimate free API, a broken documentation link or an updated free-tier policy? Contributions are welcome.
 
@@ -310,7 +399,8 @@ Suggested contribution format:
 - Last checked:
 ```
 
-## Disclaimer & licensing
+<a id="disclaimer"></a>
+## 📄 Disclaimer & licensing
 
 This is an independent community-curated directory. YAPORA is not affiliated with, endorsed by or sponsored by the listed API providers. Provider names and trademarks belong to their respective owners. Links are provided for discovery and convenience. Always read each provider's latest documentation, terms, privacy policy and licence before integration. Quotas and free plans can change without notice.
 
@@ -319,3 +409,17 @@ Unless otherwise stated, this directory text may be reused under the repository'
 ---
 
 YAPORA Talk Freely. Explore Reels. Play Games. Stay Protected. Free API Hub · Community developer resource · Verify provider terms before production use.
+
+---
+
+<div align="center">
+
+## 🧡 About YAPORA
+
+**Talk Freely. Explore Reels. Play Games. Stay Protected.**
+
+A community-driven developer resource by YAPORA.
+
+**Build useful things. Keep learning. Share what you discover.**
+
+</div>
